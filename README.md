@@ -1,14 +1,13 @@
 # Event Management System
 
-A web-based Event Management System developed using PHP and MySQL. This project helps users explore event packages, book events, view galleries, and submit feedback. It also provides an admin panel to manage packages, bookings, galleries, and customer feedback.
+A web-based Event Management System developed using **PHP and MySQL**. This project provides a platform where users can explore event packages, book events, view galleries, and submit feedback. Admins can manage packages, bookings, gallery images, and customer feedback through a separate admin panel.
 
 ## 🚀 Features
 
 ### 👨‍💼 Admin Panel
 - Admin Login and Logout
-- Add and Manage Event Packages
-- Edit and Delete Packages
-- Add and Manage Gallery Images
+- Add, Edit, View and Delete Event Packages
+- Manage Gallery Images
 - View Customer Bookings
 - Update Booking Status
 - View Customer Feedback
@@ -25,60 +24,42 @@ A web-based Event Management System developed using PHP and MySQL. This project 
 
 ## 🛠️ Technologies Used
 
-- **Frontend:** HTML, CSS, JavaScript
-- **Backend:** PHP
-- **Database:** MySQL
-- **Local Server:** XAMPP
-- **Database Management:** phpMyAdmin
+| Technology | Purpose |
+|---|---|
+| HTML | Webpage Structure |
+| CSS | Website Styling |
+| JavaScript | Frontend Functionality |
+| PHP | Backend Development |
+| MySQL | Database Management |
+| XAMPP | Local Server |
+| phpMyAdmin | Database Administration |
 
 ## 📁 Project Structure
 
 ```text
 Event-Management-System/
 │
-├── admin/
-│   ├── add_gallery.php
-│   ├── add_package.php
-│   ├── edit_package.php
-│   ├── delete_gallery.php
-│   ├── delete_package.php
-│   ├── view_booking.php
-│   ├── view_feedback.php
-│   ├── view_gallery.php
-│   ├── view_package.php
-│   └── index.php
+├── admin/                  # Admin panel
+├── uploads/                # Event and gallery images
+├── user/                   # User panel
 │
-├── user/
-│   ├── register.php
-│   ├── login.php
-│   ├── index.php
-│   ├── view_package.php
-│   ├── package_details.php
-│   ├── book_package.php
-│   ├── my_booking.php
-│   ├── view_gallery.php
-│   └── feedback.php
-│
-├── uploads/
-│   └── Event Images
-│
-├── database/
-│   └── event_managment_db.sql
-│
-├── db.php
-├── index.php
-└── README.md
+├── .gitignore              # Git ignored files
+├── LICENSE                 # Project License
+├── README.md               # Project Documentation
+├── db.php                  # Database Connection
+├── event_managment_db.sql  # MySQL Database
+└── index.php                # Main Homepage
 ```
 
 ## ⚙️ Installation and Setup
 
 ### 1. Install XAMPP
 
-Download and install XAMPP on your computer.
+Download and install [XAMPP](https://www.apachefriends.org/).
 
 ### 2. Clone the Repository
 
-Open the terminal and execute:
+Open your terminal and run:
 
 ```bash
 git clone https://github.com/siddharth11102008/Event-Management-System.git
@@ -86,28 +67,31 @@ git clone https://github.com/siddharth11102008/Event-Management-System.git
 
 ### 3. Move Project to XAMPP
 
-Copy the project folder into:
+Copy the cloned project folder into:
 
 ```text
 C:\xampp\htdocs\
 ```
 
-### 4. Start XAMPP
+### 4. Start XAMPP Services
 
-Start the following services:
+Open XAMPP Control Panel and start:
+
 - Apache
 - MySQL
 
-### 5. Create Database
+### 5. Create and Import Database
 
 1. Open `http://localhost/phpmyadmin/`.
 2. Create a database named `event_managment_db`.
-3. Select the database.
-4. Import the provided SQL file.
+3. Select the newly created database.
+4. Click the **Import** tab.
+5. Choose `event_managment_db.sql`.
+6. Click **Import** or **Go**.
 
 ### 6. Configure Database Connection
 
-Open `db.php` and configure your MySQL connection:
+Open `db.php` and check the database connection settings:
 
 ```php
 <?php
@@ -119,6 +103,8 @@ if (!$conn) {
 ?>
 ```
 
+Update the username, password, or database name if your local MySQL configuration is different.
+
 ### 7. Run the Project
 
 Open your browser and visit:
@@ -129,7 +115,7 @@ http://localhost/Event-Management-System/
 
 ## 🎯 Project Objective
 
-The main objective of this project is to develop a simple and user-friendly platform for managing event packages, customer bookings, event galleries, and feedback through separate admin and user panels.
+The objective of this project is to develop a user-friendly web application that simplifies event package management and customer booking processes. It provides separate interfaces for administrators and users to manage event-related activities efficiently.
 
 ## 👨‍💻 Developer
 
@@ -139,6 +125,10 @@ Diploma in Computer Engineering
 
 GitHub: [siddharth11102008](https://github.com/siddharth11102008)
 
+## 📄 License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+
 ---
 
-⭐ If you find this project useful, consider giving it a star!
+⭐ If you find this project useful, consider giving it a star on GitHub!
