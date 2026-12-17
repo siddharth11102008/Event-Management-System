@@ -1,0 +1,19 @@
+# Environment files
+.env
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+.DS_Store
+
+# MySQL database files
+*.ibd
+*.frm
+*.opt
+
+# Backup files
+*.bak
+*.sql~
